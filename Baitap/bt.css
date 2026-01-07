@@ -1,0 +1,11 @@
+.title_01{
+    margin-top:0;
+}
+.title_02,.title_02 + p{
+    margin-top:0;
+    margin-bottom:0;
+}
+.price{
+    color:rgb(215, 9, 9);
+    font-weight:bolder;  
+}
